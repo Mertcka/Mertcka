@@ -1,16 +1,46 @@
-## Hi there 👋
+<div align="center">
+  <img src="assets/profile-banner.svg" alt="Mert Cakar — Computer Science and Artificial Intelligence" width="100%" />
+  <br><br>
+  <a href="https://www.linkedin.com/in/mert-%C3%A7akar/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Mertcka?tab=repositories">Repositories</a>
+</div>
 
-<!--
-**Mertcka/Mertcka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About me
 
-Here are some ideas to get you started:
+I'm Mert, a Computer Science student at **South Westphalia University of Applied Sciences (FH Südwestfalen)** in Germany, specializing in **Artificial Intelligence**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in the intersection of AI, software engineering and business process automation. My goal is to turn technical concepts into practical, well-engineered applications that solve real problems.
+
+## Areas of focus
+
+| Artificial Intelligence | Software Engineering | Automation |
+| :--- | :--- | :--- |
+| Machine Learning | Backend Development | Intelligent Workflows |
+| Deep Learning | REST APIs & Databases | Process Digitalization |
+| Natural Language Processing | Web Development | Document Processing |
+
+## Technologies & tools
+
+**Development:** JavaScript · SQL · Git · GitHub · Visual Studio Code
+
+**Currently exploring:** Python for AI · Neural Networks · NLP · Intelligent Automation
+
+## Project portfolio
+
+I'm building a collection of personal projects around applied AI, software development and digital automation.
+
+My focus is on reproducible implementations, meaningful documentation, testing and clearly communicating the technical decisions behind each project.
+
+Completed projects will be featured here with source code, screenshots, setup instructions and technical details.
+
+## Connect
+
+Interested in discussing technology, collaboration or professional opportunities?
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/mert-%C3%A7akar/) · [Explore my GitHub repositories](https://github.com/Mertcka?tab=repositories)
+
+---
+
+<div align="center">
+  <sub>Learn continuously. Build thoughtfully. Improve with every project.</sub>
+</div>
