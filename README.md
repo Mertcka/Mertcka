@@ -31,7 +31,19 @@ I'm building a collection of personal projects around applied AI, software devel
 
 My focus is on reproducible implementations, meaningful documentation, testing and clearly communicating the technical decisions behind each project.
 
-Completed projects will be featured here with source code, screenshots, setup instructions and technical details.
+### [DocuMind AI](https://github.com/Mertcka/documind-ai)
+
+**Intelligent PDF analysis and question answering** · v1.0.0
+
+A local-first document assistant that combines PDF extraction, BM25 information retrieval, page-level evidence and optional local language-model synthesis.
+
+- Responsive document workspace with PDF upload and question answering
+- REST API and page-aware document indexing
+- Automated tests and a GitHub Actions workflow
+
+`Python` · `FastAPI` · `BM25` · `RAG` · `JavaScript`
+
+[View source code and setup instructions](https://github.com/Mertcka/documind-ai)
 
 ## Connect
 
