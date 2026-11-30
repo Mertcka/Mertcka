@@ -73,6 +73,20 @@ A local-first monitoring application for explicitly registered network targets, 
 
 [View source code and setup instructions](https://github.com/Mertcka/netpulse)
 
+### [DeepVision AI](https://github.com/Mertcka/deepvision-ai)
+
+**Handwritten digit classification and neural network evaluation** · v1.0.0
+
+A reproducible computer vision experiment comparing logistic regression with a two-hidden-layer neural network on the scikit-learn digits dataset.
+
+- Stratified training, validation and holdout splits with validation-only checkpoint selection
+- Measured holdout accuracy of 96.67% for the MLP in the documented reference run
+- Interactive digit drawing, inference, training curves and confusion matrices
+
+`Python` · `scikit-learn` · `NumPy` · `FastAPI` · `Machine Learning`
+
+[View source code and experiment report](https://github.com/Mertcka/deepvision-ai)
+
 ## Connect
 
 Interested in discussing technology, collaboration or professional opportunities?
