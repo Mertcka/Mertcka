@@ -45,6 +45,20 @@ A local-first document assistant that combines PDF extraction, BM25 information 
 
 [View source code and setup instructions](https://github.com/Mertcka/documind-ai)
 
+### [InvoiceFlow](https://github.com/Mertcka/invoiceflow)
+
+**Document automation and invoice review** · v1.0.0
+
+A local-first invoice processing prototype for extracting labelled data from PDFs, reviewing structured records, reconciling totals and exporting UBL-shaped XML drafts.
+
+- Human-in-the-loop data extraction and validation
+- Exact decimal arithmetic and reconciliation checks
+- Structured XML draft generation, REST API and automated tests
+
+`Python` · `FastAPI` · `PDF Processing` · `XML` · `JavaScript`
+
+[View source code and setup instructions](https://github.com/Mertcka/invoiceflow)
+
 ## Connect
 
 Interested in discussing technology, collaboration or professional opportunities?
