@@ -59,6 +59,20 @@ A local-first invoice processing prototype for extracting labelled data from PDF
 
 [View source code and setup instructions](https://github.com/Mertcka/invoiceflow)
 
+### [NetPulse](https://github.com/Mertcka/netpulse)
+
+**Local network monitoring and infrastructure dashboard** · v1.0.0
+
+A local-first monitoring application for explicitly registered network targets, combining ICMP and TCP probes, SQLite-backed history and interactive visualizations.
+
+- Scheduled and manual connectivity checks with real measurement history
+- Latency charts, observed success ratios and failed-probe sequences
+- Separate simulated demo environment, REST API and automated tests
+
+`Python` · `FastAPI` · `SQLite` · `TCP/IP` · `JavaScript` · `SVG`
+
+[View source code and setup instructions](https://github.com/Mertcka/netpulse)
+
 ## Connect
 
 Interested in discussing technology, collaboration or professional opportunities?
