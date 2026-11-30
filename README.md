@@ -1,6 +1,7 @@
 <div align="center">
   <img src="assets/profile-banner.svg" alt="Mert Cakar — Computer Science and Artificial Intelligence" width="100%" />
   <br><br>
+  <a href="https://mertcka.github.io/"><strong>Portfolio Website</strong></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/mert-%C3%A7akar/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://github.com/Mertcka?tab=repositories">Repositories</a>
 </div>
@@ -27,7 +28,7 @@ I'm interested in the intersection of AI, software engineering and business proc
 
 ## Project portfolio
 
-I'm building a collection of personal projects around applied AI, software development and digital automation.
+Explore five AI-assisted learning projects and my developer portfolio, with reproducible experiments and **61 passing local automated tests** across the application projects.
 
 My focus is on reproducible implementations, meaningful documentation, testing and clearly communicating the technical decisions behind each project.
 
@@ -101,11 +102,21 @@ A local-first text analysis workspace combining keyword extraction, extractive s
 
 [View source code and evaluation report](https://github.com/Mertcka/textintel)
 
+### [Developer Portfolio](https://mertcka.github.io/)
+
+**Personal portfolio website** · Live on GitHub Pages
+
+A responsive static website presenting my studies, focus areas and all five technical projects with interactive category filters and documented experiment results.
+
+`HTML` · `CSS` · `JavaScript` · `GitHub Pages`
+
+[Visit the live website](https://mertcka.github.io/) · [View source code](https://github.com/Mertcka/mertcka.github.io)
+
 ## Connect
 
 Interested in discussing technology, collaboration or professional opportunities?
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/mert-%C3%A7akar/) · [Explore my GitHub repositories](https://github.com/Mertcka?tab=repositories)
+[Visit my portfolio](https://mertcka.github.io/) · [Connect with me on LinkedIn](https://www.linkedin.com/in/mert-%C3%A7akar/) · [Explore my GitHub repositories](https://github.com/Mertcka?tab=repositories)
 
 ---
 
