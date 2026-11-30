@@ -87,6 +87,20 @@ A reproducible computer vision experiment comparing logistic regression with a t
 
 [View source code and experiment report](https://github.com/Mertcka/deepvision-ai)
 
+### [TextIntel](https://github.com/Mertcka/textintel)
+
+**Bilingual NLP and IT support ticket classification** · v1.0.0
+
+A local-first text analysis workspace combining keyword extraction, extractive summarization, lexical sentiment heuristics and trained TF-IDF classifiers.
+
+- German and English text analytics with transparent sentiment evidence
+- Logistic regression and multinomial naive Bayes, with an uncertainty heuristic
+- Reproducible evaluation on 40 fictional holdout tickets (95% raw accuracy for naive Bayes) and automated tests
+
+`Python` · `scikit-learn` · `FastAPI` · `NLP` · `JavaScript`
+
+[View source code and evaluation report](https://github.com/Mertcka/textintel)
+
 ## Connect
 
 Interested in discussing technology, collaboration or professional opportunities?
